@@ -1,20 +1,143 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# NoteFlow
 
-# Run and deploy your AI Studio app
+A modern AI-powered note-taking application focused on simplicity, productivity, and clean user experience.
 
-This contains everything you need to run your app locally.
+NoteFlow allows users to create, organize, and manage notes efficiently while integrating AI-powered assistance for faster workflows and smarter content generation.
 
-View your app in AI Studio: https://ai.studio/apps/dbafdffb-9f80-448f-9e45-ca6ad6b87d7f
+---
 
-## Run Locally
+## Features
 
-**Prerequisites:**  Node.js
+* User authentication and protected routes
+* Create, edit, and delete notes
+* AI-powered note assistance
+* Responsive and modern UI
+* Secure backend architecture
+* Cloud database integration
+* Fast performance with Next.js
+* Clean and scalable project structure
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Tech Stack
+
+### Frontend
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+
+### Backend
+
+* Next.js API Routes
+* JWT Authentication
+* PostgreSQL / Neon Database
+
+### AI Integration
+
+* Google Gemini API
+
+---
+
+## Project Structure
+
+```bash
+noteflow/
+├── app/
+├── components/
+├── lib/
+├── public/
+├── styles/
+├── server/
+├── package.json
+├── tsconfig.json
+└── README.md
+```
+
+---
+
+## Environment Variables
+
+Create a `.env` file in the root directory.
+
+```env
+DATABASE_URL=
+JWT_SECRET=
+GEMINI_API_KEY=
+NEXT_PUBLIC_APP_URL=
+```
+
+---
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/noteflow.git
+```
+
+Move into the project directory:
+
+```bash
+cd noteflow
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+The application will run on:
+
+```bash
+http://localhost:3000
+```
+
+---
+
+## Screenshots
+
+You can add screenshots of your application here.
+
+```md
+![Home](./public/home.png)
+![Dashboard](./public/dashboard.png)
+```
+
+---
+
+## Deployment
+
+The project can be deployed on platforms such as:
+
+* Vercel
+* Railway
+* Render
+* Netlify
+
+---
+
+## Future Improvements
+
+* Real-time collaboration
+* Rich text editor
+* AI summarization
+* Markdown support
+* File uploads
+* Dark mode support
+
+---
+
+## Author
+
+Heemaan Rana
+
