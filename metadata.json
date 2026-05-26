@@ -1,0 +1,6 @@
+{
+  "name": "NoteFlow",
+  "description": "An AI-powered collaborative note-taking platform with clean Notion-inspired UI, rich editor, sharing, and intelligent writing assistants in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
